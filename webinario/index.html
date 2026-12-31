@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grátis: O Roteiro do Webinário de 1 Hora que Vende</title>
+<meta name="description" content="Os 9 blocos de um webinário que vende, do primeiro minuto até o Pix. Guia gratuito.">
+<meta property="og:title" content="O Roteiro do Webinário de 1 Hora que Vende (grátis)">
+<meta property="og:description" content="Os 9 blocos, do primeiro minuto até o Pix.">
+<!-- Meta Pixel (ebook 360) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+fbq("init","1316097269989462");fbq("track","PageView");
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1316097269989462&ev=PageView&noscript=1"/></noscript>
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#0d0d0d;color:#fff;line-height:1.5}
+.w{max-width:560px;margin:0 auto;padding:28px 20px 40px}.tag{display:inline-block;background:#ffd400;color:#000;font-weight:800;font-size:12px;letter-spacing:1px;padding:4px 10px;margin-bottom:14px}
+h1{font-size:30px;line-height:1.1;font-weight:900}h1 span{color:#ffd400}.sub{color:#cfcfcf;font-size:17px;margin:12px 0 20px}
+.mock{background:#fff;color:#000;border-radius:6px;padding:16px;margin:0 auto 22px;max-width:300px;box-shadow:12px 12px 0 #ffd400;transform:rotate(-2deg)}
+.mock b{display:block;font-size:20px;line-height:1.1}.mock small{color:#555}
+ul.b{list-style:none;margin:0 0 22px}ul.b li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid #222}ul.b li:before{content:"✓";position:absolute;left:0;color:#ffd400;font-weight:900}
+form{background:#1a1a1a;border:2px solid #ffd400;padding:18px;border-radius:6px}label{font-size:13px;color:#bbb;display:block;margin:10px 0 4px}
+input{width:100%;padding:14px;font-size:16px;border:1px solid #333;border-radius:4px;background:#fff;color:#000}
+button,.btn{display:block;width:100%;margin-top:16px;padding:16px;font-size:18px;font-weight:900;background:#ffd400;color:#000;border:0;border-radius:4px;cursor:pointer;text-align:center;text-decoration:none}
+button:disabled{opacity:.6}.priv{font-size:12px;color:#888;text-align:center;margin-top:10px}.err{color:#ff6b6b;font-size:14px;margin-top:8px;display:none}
+footer{text-align:center;color:#666;font-size:12px;margin-top:30px}</style></head><body><div class="w">
+<div class="tag">GUIA GRATUITO</div>
+<h1>Uma aula de 1 hora com 50 pessoas pode vender mais que <span>um mês inteiro de posts.</span></h1>
+<p class="sub">Baixe grátis o roteiro dos 9 blocos que eu uso para vender ao vivo, do primeiro minuto até o Pix.</p>
+<a class="btn" href="#f" style="margin:0 0 24px">QUERO O ROTEIRO GRÁTIS ↓</a>
+<div class="mock"><small>GUIA GRATUITO · PDF</small><b>O Roteiro do Webinário de 1 Hora que Vende</b><small>Os 9 blocos, do primeiro minuto até o Pix</small></div>
+<ul class="b">
+<li>O mapa da 1 hora: o que dizer em cada minuto</li>
+<li>As 3 viradas de crença que fazem a pessoa querer comprar</li>
+<li>A frase de transição da aula para a oferta (onde a maioria trava)</li>
+<li>Os números de referência: inscrição, presença e venda</li>
+<li>Os 5 erros que matam um webinário + checklist antes de entrar ao vivo</li>
+</ul>
+<form id="f" novalidate>
+<label for="nome">Seu primeiro nome</label><input id="nome" name="nome" autocomplete="given-name" required>
+<label for="email">Seu melhor e-mail</label><input id="email" name="email" type="email" autocomplete="email" required>
+<label for="whats">WhatsApp com DDD</label><input id="whats" name="whatsapp" type="tel" inputmode="tel" placeholder="(11) 99999-9999" autocomplete="tel" required>
+<button id="bt" type="submit">QUERO O ROTEIRO GRÁTIS</button>
+<p class="err" id="er">Confira os dados: nome, e-mail válido e WhatsApp com DDD.</p>
+<p class="priv">O guia chega no seu e-mail e no seu WhatsApp. Sem spam.</p>
+</form>
+<footer>Pablito · Invencível Ads</footer></div>
+<script>
+// Campos enviados: nome, email, whatsapp, tag, origem, utm_*, fbclid, event_id.
+// Envia (form-urlencoded) nome, email, whatsapp, tag "isca-webinario", UTMs e event_id (mesmo ID do Lead do pixel, para a API de Conversões deduplicar).
+const ENDPOINT = "salvar.php"; // mesmo padrão do /diagnostico: salvar.php grava CSV de backup e repassa ao webhook do GHL
+const OBRIGADO = "obrigado.html";
+const q = new URLSearchParams(location.search);
+document.getElementById("f").addEventListener("submit", async e => {
+  e.preventDefault();
+  const nome = f.nome.value.trim(), email = f.email.value.trim(), w = f.whatsapp.value.replace(/\D/g, "");
+  const er = document.getElementById("er");
+  if (!nome || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || w.length < 10 || w.length > 13) { er.style.display = "block"; return; }
+  er.style.display = "none";
+  const bt = document.getElementById("bt"); bt.disabled = true; bt.textContent = "Enviando...";
+  const whatsapp = w.startsWith("55") && w.length >= 12 ? "+" + w : "+55" + w;
+  const dados = { nome, email, whatsapp, tag: "isca-webinario", origem: "captura-roteiro-webinario",
+    utm_source: q.get("utm_source") || "", utm_medium: q.get("utm_medium") || "", utm_campaign: q.get("utm_campaign") || "",
+    utm_content: q.get("utm_content") || "", utm_term: q.get("utm_term") || "", fbclid: q.get("fbclid") || "" };
+  const eventID = "lead-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8);
+  try { await fetch(ENDPOINT, { method: "POST", headers: { "Accept": "application/json" }, body: new URLSearchParams({ ...dados, event_id: eventID }) }); } catch (_) {}
+  if (window.fbq) fbq("track", "Lead", { content_name: "isca-roteiro-webinario" }, { eventID });
+  sessionStorage.setItem("lead_ok", "1"); sessionStorage.setItem("lead_nome", nome);
+  setTimeout(() => location.href = OBRIGADO + "?n=" + encodeURIComponent(nome), 400);
+});
+</script></body></html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Seu mapa chegou | Pablito Ads</title>
+<script>
+var CHECKOUT_LT3H = 'https://pay.cakto.com.br/xz26kmh_1138079';
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1316097269989462');fbq('track','PageView');
+(function(){ // Lead uma vez só por envio
+  var q=new URLSearchParams(location.search), id=q.get('e')||'';
+  if(id && !localStorage.getItem('lead_'+id)){ localStorage.setItem('lead_'+id,'1');
+    fbq('track','Lead',{content_name:'Mapa do Primeiro Low Ticket'},{eventID:id}); }
+})();
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;color:#fff;background:#0b0b0b}
+.w{max-width:520px;margin:0 auto;padding:28px 20px 50px}.tag{font-size:12px;letter-spacing:.25em;color:#aaa;text-align:center}
+h1{font-size:30px;line-height:1.08;text-transform:uppercase;font-weight:900;text-align:center;margin:12px 0}
+h2{font-size:25px;line-height:1.1;text-transform:uppercase;font-weight:900;margin:0 0 12px}
+mark{background:#E10600;color:#fff;padding:0 .15em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+p{color:#ddd;font-size:17px;line-height:1.5}
+a.btn{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:18px;padding:17px;border-radius:6px;text-transform:uppercase}
+.dl{background:#fff;color:#111;box-shadow:0 6px 0 #999}
+.buy{background:#E10600;color:#fff;box-shadow:0 6px 0 #8a0400;margin-top:18px}
+.of{background:#161616;border:1px solid #2a2a2a;border-radius:10px;padding:22px;margin-top:34px}
+ul{list-style:none;padding:0;margin:0 0 10px}li{font-size:16px;line-height:1.4;padding:6px 0 6px 28px;position:relative;color:#fff}
+li:before{content:"✓";position:absolute;left:0;top:5px;color:#E10600;font-weight:900}
+.pr{font-size:44px;font-weight:900;color:#E10600;line-height:1;margin:14px 0 0}
+.small{font-size:13px;color:#888;text-align:center;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="tag">PASSO 1 DE 2 · PRONTO</div>
+  <h1><span id="nm">Seu</span> mapa <mark>chegou</mark></h1>
+  <p style="text-align:center">Baixe agora e salve no celular para consultar quando for escolher.</p>
+  <a class="btn dl" href="mapa-do-primeiro-low-ticket.pdf" download>Baixar o mapa (PDF)</a>
+
+  <div class="of">
+    <div class="tag" style="text-align:left">PASSO 2 · O PRÓXIMO PASSO NATURAL</div>
+    <h2 style="margin-top:10px">Escolheu o produto? Agora <mark>monta em 3 horas</mark> e testa com R$ 60.</h2>
+    <p>O mapa te mostra <b>o que</b> vender. O <b>Low Ticket em 3 Horas</b> te mostra <b>como</b> colocar no ar e ver se alguém compra, sem gastar semanas:</p>
+    <ul>
+      <li>Transformar a ideia em oferta</li>
+      <li>Fazer produto, página e criativos com IA</li>
+      <li>Subir a campanha de validação com R$ 60</li>
+      <li>Ler os números e saber se continua ou troca</li>
+    </ul>
+    <div class="pr">R$ 37</div>
+    <a class="btn buy" id="buy" href="#">Quero montar meu low ticket</a>
+    <p class="small">Pagamento seguro pela Cakto. Garantia de 7 dias.</p>
+  </div>
+</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), n=(q.get('n')||'').replace(/[<>]/g,'').slice(0,30);
+  if(n) document.getElementById('nm').textContent=n+', seu';
+  var b=document.getElementById('buy'), u=CHECKOUT_LT3H, keep=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+  try{ var url=new URL(u); keep.forEach(function(k){var v=sessionStorage.getItem(k); if(v) url.searchParams.set(k,v);}); if(!url.searchParams.get('utm_source')) url.searchParams.set('utm_source','isca-mapa'); b.href=url.toString(); }catch(e){ b.href=u; }
+  b.addEventListener('click',function(){ fbq('track','InitiateCheckout',{content_name:'Low Ticket em 3 Horas',value:37,currency:'BRL'}); });
+})();
+</script>
+</body>
+</html>
